@@ -1,0 +1,43 @@
+name: receipt_tracker
+description: An AI-powered receipt tracking app for iOS and Android
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tesseract_ocr: ^0.4.24
+  # UI & Icons
+  cupertino_icons: ^1.0.2
+  
+  # State Management & Storage
+  shared_preferences: ^2.2.2
+  
+  # Image Processing
+  image_picker: ^1.0.7
+  
+  # HTTP & API
+  http: ^1.2.0
+  
+  # Formatting
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # If you want to add custom fonts or assets, uncomment and configure:
+  # assets:
+  #   - assets/images/
+  
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
